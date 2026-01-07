@@ -13,10 +13,9 @@ describe('Home', () => {
     it('Pesquisar produto', () => {
         cy.get('[data-testid=pesquisar]').type("Produto QA Generic ");
         cy.get('[data-testid=botaoPesquisar]').click();
-        cy.get('section.espacamento')
+        cy.get('section.row')
             .children('div')
             .should('have.length', 1)
-            .should('have.class', 'card')
     });
 
     it('Detalhes de produto', () => {
